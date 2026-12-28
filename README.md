@@ -52,8 +52,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kazory1115&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kazory1115&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+<img src="https://gstats.vercel.app/api?username=kazory1115&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+<img src="https://gstats.vercel.app/api/top-langs/?username=kazory1115&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=kazory1115&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 
