@@ -21,6 +21,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          sudo chown -R "$(id -u):$(id -g)" dist
           cd dist
           git init --object-format=sha256 -b output
           git config user.name "github-actions[bot]"
